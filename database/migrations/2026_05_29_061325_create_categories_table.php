@@ -15,21 +15,20 @@ return new class extends Migration
 
             $table->id();
 
-            // Categoria pertenece a un club
             $table->foreignId('club_id')
                 ->constrained('clubs')
                 ->cascadeOnDelete();
 
-            // Categoria pertenece a una division
+
             $table->foreignId('division_id')
                 ->constrained('divisiones')
                 ->cascadeOnDelete();
 
             $table->string('name', 100);
 
-            $table->integer('year_since');
+            $table->integer('min_age');
 
-            $table->integer('year_until');
+            $table->integer('max_age');
 
             $table->integer('order')->default(0);
 

@@ -9,8 +9,7 @@ class Create extends Component
 {
     public PostForm $form;
 
-    public function save()
-    {
+    public function save() {
         $this->form->store();
 
         session()->flash(
@@ -21,8 +20,8 @@ class Create extends Component
         return redirect()->route('clubs.index');
     }
 
-    public function render()
-    {
+    public function render(){
+
         return view('livewire.clubs.create')
         ->layout('layouts.app');
     }

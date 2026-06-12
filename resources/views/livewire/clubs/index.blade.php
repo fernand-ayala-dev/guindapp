@@ -1,4 +1,4 @@
-<div class="p-6 bg-gray-100 min-h-screen">
+<div class="p-6 bg-zinc-900 min-h-screen">
 
     <div class="flex justify-between items-center mb-4">
 
@@ -26,7 +26,7 @@
     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
 
         @foreach ($clubs as $club)
-            <div class="bg-white shadow-lg rounded-2xl p-6 border border-gray-100">
+            <div class="bg-orange-100 shadow-lg rounded-2xl p-6 border border-gray-100">
 
                 <div class="mb-4">
                     <h2 class="text-xl font-bold text-gray-800">

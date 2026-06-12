@@ -27,4 +27,17 @@ class Club extends Model
     {
         return $this->hasMany(Category::class);
     }
+
+    public function users(): HasMany
+    {
+        return $this->hasMany(User::class);
+    }
+
+    public function admin()
+    {
+        return $this->users()
+            ->whereHas('roles', function ($query) {
+                $query->where('name', 'Administrador');
+            });
+    }
 }

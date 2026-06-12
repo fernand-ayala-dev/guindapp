@@ -18,7 +18,7 @@ return new class extends Migration
                 ->constrained('clubs')
                 ->cascadeOnDelete();
 
-            $table->string('nombre',100);
+            $table->string('name',100);
 
             $table->timestamps();
         });

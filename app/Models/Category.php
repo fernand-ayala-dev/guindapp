@@ -3,6 +3,7 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Category extends Model
@@ -13,21 +14,26 @@ class Category extends Model
         'club_id',
         'division_id',
         'name',
-        'year_since',
-        'year_until',
+        'min_age',
+        'max_age',
         'order',
         'active',
     ];
 
-    // Categoria pertenece a un club
     public function club(): BelongsTo
     {
         return $this->belongsTo(Club::class);
     }
 
-    // Categoria pertenece a una division
     public function division(): BelongsTo
     {
         return $this->belongsTo(Division::class);
     }
+
+    public function users(): HasMany
+    {
+        return $this->hasMany(User::class);
+    }
+
+
 }

@@ -14,4 +14,15 @@
             </div>
         </div>
     </div>
+    @if(auth()->user()->isSuperAdmin())
+
+    <h1>Panel Super Admin</h1>
+
+@endif
+
+@if(auth()->user()->isAdmin())
+
+    <h1>Panel Administrador</h1>
+
+@endif
 </x-app-layout>

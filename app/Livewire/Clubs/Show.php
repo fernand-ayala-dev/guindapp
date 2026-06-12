@@ -9,13 +9,11 @@ class Show extends Component
 {
     public Club $club;
 
-    public function mount(Club $club)
-    {
+    public function mount(Club $club) {
         $this->club = $club;
     }
 
-    public function render()
-    {
+    public function render() {
         return view('livewire.clubs.show')
         ->layout('layouts.app');
     }

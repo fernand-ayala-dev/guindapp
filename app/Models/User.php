@@ -7,6 +7,7 @@ use Database\Factories\UserFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class User extends Authenticatable
 {
@@ -19,9 +20,17 @@ class User extends Authenticatable
      * @var list<string>
      */
     protected $fillable = [
+        'club_id',
+        'category_id',
         'name',
+        'surname',
         'email',
         'password',
+        'birth_date',
+        'dni',
+        'phone',
+        'address',
+        'active',
     ];
 
     /**
@@ -45,5 +54,41 @@ class User extends Authenticatable
             'email_verified_at' => 'datetime',
             'password' => 'hashed',
         ];
+    }
+
+    public function club(): BelongsTo
+    {
+        return $this->belongsTo(Club::class);
+    }
+
+    public function category():BelongsTo
+    {
+        return $this->belongsTo(Category::class);
+    }
+
+    public function roles() {
+        return $this->belongsToMany(
+            Role::class,
+            'users_roles',
+            'user_id',
+            'rol_id'
+        );
+    }
+
+    public function hasRole(string $role): bool {
+        return $this->roles()
+            ->where('name' , $role)
+            ->exists();
+
+    }
+
+    public function isSuperAdmin(): bool
+    {
+        return $this->hasRole('Super Admin');
+    }
+
+    public function isAdmin(): bool
+    {
+        return $this->hasRole('Administrador');
     }
 }

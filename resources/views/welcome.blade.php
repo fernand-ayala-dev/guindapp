@@ -46,14 +46,11 @@
                         Login
                     </a>
 
-                    <a href="{{ route('register') }}"
-                        class="px-5 py-2 rounded-xl bg-red-800 text-white hover:bg-red-900 transition">
-                        Empezar
-                    </a>
+
                 @endguest
 
                 @auth
-                    <a href="{{ route('dashboard') }}"
+                    <a href="/"
                         class="px-5 py-2 rounded-xl bg-red-700 text-white hover:bg-red-800 transition">
                         Dashboard
                     </a>

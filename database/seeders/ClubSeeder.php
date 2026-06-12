@@ -15,11 +15,11 @@ class ClubSeeder extends Seeder
     {
         DB::table('clubs')->insert( [
             [
-                'name' => 'SIC',
-                'address' => 'Av. Blanco Encalada 404, San Isidro',
-                'phone' => '4766-2030',
-                'email' => ' administracion@sanisidroclub.com.ar',
-                'shield' => 'clubs/sic.png',
+                'name' => 'Curupayti',
+                'address' => 'Acassuso 2450, Hurlingham',
+                'phone' => '1153632312',
+                'email' => 'curupaytirugby.com.ar',
+                'shield' => 'clubs/curupayti.png',
             ],
 
             [
@@ -47,12 +47,13 @@ class ClubSeeder extends Seeder
             ],
 
             [
-                'name' => 'Curupayti',
-                'address' => 'Acassuso 2450, Hurlingham',
-                'phone' => '1153632312',
-                'email' => 'curupaytirugby.com.ar',
-                'shield' => 'clubs/curupayti.png',
+                'name' => 'SIC',
+                'address' => 'Av. Blanco Encalada 404, San Isidro',
+                'phone' => '4766-2030',
+                'email' => ' administracion@sanisidroclub.com.ar',
+                'shield' => 'clubs/sic.png',
             ],
+
             [
                 'name' => 'Los Matreros',
                 'address' => 'Sarmiento 1371, Morón ',
