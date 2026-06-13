@@ -43,11 +43,6 @@ Route::middleware(['auth','verified','role:Administrador',
     });
 
 
-/*
-|--------------------------------------------------------------------------
-| SUPER ADMIN
-|--------------------------------------------------------------------------
-*/
 
 Route::middleware([
     'auth',
@@ -73,17 +68,12 @@ Route::middleware([
     )->name('clubs.admin.create');
 
     Route::get(
-    '/clubs/{user}/admin/edit',
+    '/admin/{user}/edit',
     EditAdmin::class
     )->name('admin.edit');
 });
 
 
-/*
-|--------------------------------------------------------------------------
-| PERFIL
-|--------------------------------------------------------------------------
-*/
 
 Route::view('profile', 'profile')
     ->middleware(['auth'])

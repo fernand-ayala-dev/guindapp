@@ -10,7 +10,7 @@
     @vite(['resources/css/app.css', 'resources/js/app.js'])
 </head>
 
-<body class="antialiased font-sans bg-slate-50 text-slate-800">
+<body>
 
     {{-- NAVBAR --}}
     <header class="sticky top-0 z-50 bg-gray-900 backdrop-blur-md border-b border-slate-200">
@@ -37,7 +37,6 @@
             </div>
 
 
-            {{-- BOTONES --}}
             <div class="flex gap-3">
 
                 @guest
@@ -61,12 +60,12 @@
         </div>
     </header>
 
-    {{-- HERO --}}
+
     <section id="inicio" class="py-24">
 
         <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-16 items-center">
 
-            {{-- TEXTO --}}
+
             <div>
 
                 <span class="inline-flex bg-red-100 text-red-700 px-4 py-2 rounded-full text-sm font-semibold">
@@ -105,7 +104,7 @@
 
             </div>
 
-            {{-- MOCKUP --}}
+
             <div>
 
                 <div class="bg-white rounded-[40px] p-6 shadow-2xl border border-slate-200">
@@ -168,7 +167,7 @@
         </div>
     </section>
 
-    {{-- FEATURES --}}
+
     <section id="features" class="py-24 bg-white border-y border-slate-200">
 
         <div class="max-w-7xl mx-auto px-6">
@@ -240,56 +239,8 @@
         </div>
     </section>
 
-    {{-- STATS --}}
-    <section id="stats" class="py-24">
 
-        <div class="max-w-7xl mx-auto px-6">
 
-            <div class="grid md:grid-cols-2 xl:grid-cols-4 gap-6">
-
-                <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-8 text-center">
-                    <h4 class="text-5xl font-black text-red-700">
-                        100+
-                    </h4>
-
-                    <p class="text-slate-500 mt-3">
-                        Clubs registrados
-                    </p>
-                </div>
-
-                <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-8 text-center">
-                    <h4 class="text-5xl font-black text-red-700">
-                        5K+
-                    </h4>
-
-                    <p class="text-slate-500 mt-3">
-                        Jugadores
-                    </p>
-                </div>
-
-                <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-8 text-center">
-                    <h4 class="text-5xl font-black text-red-700">
-                        50+
-                    </h4>
-
-                    <p class="text-slate-500 mt-3">
-                        Torneos
-                    </p>
-                </div>
-
-                <div class="bg-white rounded-3xl shadow-sm border border-slate-200 p-8 text-center">
-                    <h4 class="text-5xl font-black text-red-700">
-                        24/7
-                    </h4>
-
-                    <p class="text-slate-500 mt-3">
-                        Disponible
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
 
 
     <section class="pb-24">
@@ -356,7 +307,7 @@
          </div>
     </section>
 
-    {{-- FOOTER --}}
+
     <footer id="contacto" class="bg-white border-t border-slate-200 py-10">
 
         <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between gap-6">
